@@ -1,0 +1,15 @@
+import {useCallback,useEffect,useState} from 'react';
+import {Login} from '../features/auth/Login';
+import {ApiError,friendlyError,request,type Session} from '../features/auth/client';
+import {cachedSession,forgetSession,rememberSession,sessionCacheKey} from '../features/sync/session';
+import {Workspace} from './Workspace';
+import {EditorialCover} from './EditorialCover';
+export function App(){
+  const [session,setSession]=useState<Session|null>(null),[checking,setChecking]=useState(true),[recovery,setRecovery]=useState(''),[error,setError]=useState('');
+  useEffect(()=>{let active=true;request<Session>('/auth/session').then(s=>{if(active){rememberSession(s);setSession(s);}}).catch(e=>{if(!active)return;if(e instanceof ApiError&&e.status===401){forgetSession();return;}const cached=cachedSession();if(cached)setSession(cached);else setError(friendlyError(e));}).finally(()=>{if(active)setChecking(false);});return()=>{active=false;};},[]);
+  const signedIn=useCallback((s:Session&{recoveryCode?:string})=>{rememberSession(s);setSession(s);setRecovery(s.recoveryCode||'');setError('');},[]);
+  const signedOut=useCallback(()=>{setSession(null);setRecovery('');setError('');},[]);
+  const locked=useCallback(()=>{setSession(null);setRecovery('');setError('Войди снова. Неотправленные изменения сохранены на этом устройстве.');},[]);
+  useEffect(()=>{const changed=(event:StorageEvent)=>{if(event.key===sessionCacheKey&&event.newValue===null)locked();};window.addEventListener('storage',changed);return()=>window.removeEventListener('storage',changed);},[locked]);
+  return <div className="app-shell"><a className="skip-link" href="#main-content">К содержимому</a><header className="masthead"><span className="brand">Мой ритм</span><span className="edition">Личный журнал · New York edition</span></header>{checking?<main id="main-content" tabIndex={-1}><p role="status">Открываем твоё пространство…</p></main>:!session?<main id="main-content" tabIndex={-1}><EditorialCover section="today"/><section className="hero"><div><p className="eyebrow">Маленькие действия. Свой темп.</p><h1>Планы, в которых<br/><span className="accent">есть место тебе.</span></h1><p>Задачи, привычки и время на жизнь — в одном личном пространстве.</p></div><Login onLogin={signedIn}/></section></main>:recovery?<main id="main-content" tabIndex={-1}><EditorialCover section="rhythm"/><section className="paper note"><h2>Сохрани код восстановления</h2><p>Он понадобится, если доступ ко всем passkeys будет потерян. Сохрани его в надёжном месте вне трекера.</p><code className="secret">{recovery}</code><div className="row"><button onClick={()=>navigator.clipboard.writeText(recovery).catch(()=>setError('Не удалось скопировать. Сохрани код вручную.'))}>Скопировать код</button><button className="secondary" onClick={()=>setRecovery('')}>Я сохранила код</button></div></section></main>:<Workspace session={session} onLogin={signedIn} onSignedOut={signedOut} onLocked={locked}/>} {error&&<p className="message" role="alert">{error}</p>}<footer><span>Мой ритм · личный журнал</span><span>Маленькие действия. Свой темп.</span></footer></div>;
+}

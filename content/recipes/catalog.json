@@ -1,0 +1,953 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-17",
+  "storage": {
+    "url": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+    "fridgeHours": 48,
+    "afterThawHours": 24,
+    "notes": "Холодильник 0–5 °C, морозилка около −18 °C. Убрать остывшие небольшие порции в холод в течение 1–2 часов; остатки использовать за 48 часов. Замороженные порции размораживать в холодильнике и использовать в течение 24 часов после полного размораживания; разогревать порцию один раз до горячего центра. Этикетка продукта может задавать более короткий срок.",
+    "cookingSource": "https://www.gov.uk/government/publications/cooking-your-food/cooking-your-food"
+  },
+  "foods": [
+    {
+      "id": "oats",
+      "name": "Овсяные хлопья",
+      "section": "Бакалея",
+      "unit": "g"
+    },
+    {
+      "id": "milk",
+      "name": "Молоко 2,5%, длительного хранения",
+      "section": "Молочные",
+      "unit": "ml"
+    },
+    {
+      "id": "banana",
+      "name": "Бананы",
+      "section": "Овощи и фрукты",
+      "unit": "g"
+    },
+    {
+      "id": "apple",
+      "name": "Яблоки для запекания",
+      "section": "Овощи и фрукты",
+      "unit": "g"
+    },
+    {
+      "id": "pear",
+      "name": "Груши для тушения",
+      "section": "Овощи и фрукты",
+      "unit": "g"
+    },
+    {
+      "id": "peach",
+      "name": "Персики для тушения",
+      "section": "Овощи и фрукты",
+      "unit": "g"
+    },
+    {
+      "id": "cottage",
+      "name": "Творог 2–5%",
+      "section": "Молочные",
+      "unit": "g"
+    },
+    {
+      "id": "eggs",
+      "name": "Яйца",
+      "section": "Молочные",
+      "unit": "pcs"
+    },
+    {
+      "id": "bread",
+      "name": "Хлеб цельнозерновой",
+      "section": "Хлеб",
+      "unit": "g"
+    },
+    {
+      "id": "chicken",
+      "name": "Тушка курицы: разделать, снять кожу",
+      "section": "Мясо",
+      "unit": "g"
+    },
+    {
+      "id": "potato",
+      "name": "Картофель",
+      "section": "Овощи и фрукты",
+      "unit": "g"
+    },
+    {
+      "id": "carrot",
+      "name": "Морковь",
+      "section": "Овощи и фрукты",
+      "unit": "g"
+    },
+    {
+      "id": "cabbage",
+      "name": "Капуста",
+      "section": "Овощи и фрукты",
+      "unit": "g"
+    },
+    {
+      "id": "onion",
+      "name": "Лук",
+      "section": "Овощи и фрукты",
+      "unit": "g"
+    },
+    {
+      "id": "lentils",
+      "name": "Чечевица красная",
+      "section": "Бакалея",
+      "unit": "g"
+    },
+    {
+      "id": "beans",
+      "name": "Фасоль консервированная, масса без жидкости",
+      "section": "Консервы",
+      "unit": "g"
+    },
+    {
+      "id": "pasta",
+      "name": "Макароны",
+      "section": "Бакалея",
+      "unit": "g"
+    },
+    {
+      "id": "tomato",
+      "name": "Томаты рубленые в собственном соку",
+      "section": "Консервы",
+      "unit": "g"
+    },
+    {
+      "id": "oil",
+      "name": "Масло растительное",
+      "section": "Бакалея",
+      "unit": "ml"
+    },
+    {
+      "id": "salt",
+      "name": "Соль",
+      "section": "Бакалея",
+      "unit": "g"
+    },
+    {
+      "id": "paprika",
+      "name": "Паприка без смесей",
+      "section": "Бакалея",
+      "unit": "g"
+    },
+    {
+      "id": "cinnamon",
+      "name": "Корица без смесей",
+      "section": "Бакалея",
+      "unit": "g"
+    }
+  ],
+  "prices": {
+    "checkedAt": "2026-11-17",
+    "mode": "estimate",
+    "label": "Ориентиры для планирования; актуальная база средних цен не подтверждена",
+    "reference": "https://rosstat.gov.ru/statistics/price",
+    "entries": {
+      "oats": {
+        "amount": 500,
+        "unit": "g",
+        "rub": 90,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "milk": {
+        "amount": 1000,
+        "unit": "ml",
+        "rub": 115,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "banana": {
+        "amount": 1000,
+        "unit": "g",
+        "rub": 180,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "apple": {
+        "amount": 1000,
+        "unit": "g",
+        "rub": 170,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "pear": {
+        "amount": 1000,
+        "unit": "g",
+        "rub": 240,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "peach": {
+        "amount": 1000,
+        "unit": "g",
+        "rub": 300,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "cottage": {
+        "amount": 200,
+        "unit": "g",
+        "rub": 120,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "eggs": {
+        "amount": 10,
+        "unit": "pcs",
+        "rub": 125,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "bread": {
+        "amount": 400,
+        "unit": "g",
+        "rub": 75,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "chicken": {
+        "amount": 1500,
+        "unit": "g",
+        "rub": 480,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "potato": {
+        "amount": 1000,
+        "unit": "g",
+        "rub": 65,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "carrot": {
+        "amount": 1000,
+        "unit": "g",
+        "rub": 65,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "cabbage": {
+        "amount": 1000,
+        "unit": "g",
+        "rub": 60,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "onion": {
+        "amount": 1000,
+        "unit": "g",
+        "rub": 60,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "lentils": {
+        "amount": 450,
+        "unit": "g",
+        "rub": 160,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "beans": {
+        "amount": 240,
+        "unit": "g",
+        "rub": 110,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "pasta": {
+        "amount": 450,
+        "unit": "g",
+        "rub": 100,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "tomato": {
+        "amount": 400,
+        "unit": "g",
+        "rub": 115,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "oil": {
+        "amount": 1000,
+        "unit": "ml",
+        "rub": 170,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "salt": {
+        "amount": 1000,
+        "unit": "g",
+        "rub": 40,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "paprika": {
+        "amount": 20,
+        "unit": "g",
+        "rub": 55,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      },
+      "cinnamon": {
+        "amount": 15,
+        "unit": "g",
+        "rub": 50,
+        "source": null,
+        "period": null,
+        "scope": "Оценка для планирования, не статистическое среднее"
+      }
+    }
+  },
+  "recipes": [
+    {
+      "id": "oats",
+      "name": "Запечённая овсянка с бананом",
+      "slots": [
+        "breakfast"
+      ],
+      "servings": 2,
+      "ingredients": [
+        {
+          "foodId": "oats",
+          "amount": 120,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "milk",
+          "amount": 300,
+          "unit": "ml",
+          "form": "raw"
+        },
+        {
+          "foodId": "banana",
+          "amount": 240,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "cinnamon",
+          "amount": 1,
+          "unit": "g",
+          "form": "raw"
+        }
+      ],
+      "activeMinutes": 7,
+      "passiveMinutes": 25,
+      "batchExtraMinutes": 3,
+      "maxBatchMeals": 2,
+      "resource": "oven",
+      "equipment": [
+        "oven"
+      ],
+      "steps": [
+        "Разогреть духовку до 190 °C. Банан очистить; половину размять вилкой, половину нарезать.",
+        "Смешать хлопья, молоко, размятый банан и корицу; при необходимости добавить 100–150 мл питьевой воды.",
+        "Переложить в форму, сверху разложить кусочки банана. Запекать примерно 25 минут, до мягкости хлопьев.",
+        "Разделить на две порции. Для нескольких дней готовить максимум двойную норму в подходящей форме.",
+        "Для заготовки быстро остудить небольшими порциями, убрать в холодильник в течение 1–2 часов; разогревать только нужную порцию."
+      ],
+      "substitutions": [
+        "Выбрать другой рецепт в том же приёме пищи: список покупок и заготовки пересчитаются."
+      ],
+      "fridgeHours": 48,
+      "freezable": true,
+      "storageSource": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+      "source": "https://www.bbcgoodfood.com/recipes/baked-banana-porridge",
+      "checkedAt": "2026-11-17",
+      "adaptation": "Авторская адаптация: количества и время — оценки трекера; источник поясняет способ приготовления.",
+      "video": null
+    },
+    {
+      "id": "apple-oats",
+      "name": "Овсянка с запечённым яблоком",
+      "slots": [
+        "breakfast"
+      ],
+      "servings": 2,
+      "ingredients": [
+        {
+          "foodId": "oats",
+          "amount": 120,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "milk",
+          "amount": 300,
+          "unit": "ml",
+          "form": "raw"
+        },
+        {
+          "foodId": "apple",
+          "amount": 300,
+          "unit": "g",
+          "form": "cooked"
+        },
+        {
+          "foodId": "cinnamon",
+          "amount": 1,
+          "unit": "g",
+          "form": "raw"
+        }
+      ],
+      "activeMinutes": 9,
+      "passiveMinutes": 30,
+      "batchExtraMinutes": 3,
+      "maxBatchMeals": 2,
+      "resource": "oven",
+      "equipment": [
+        "oven"
+      ],
+      "steps": [
+        "Нагреть духовку до 190 °C. Яблоки вымыть, удалить сердцевину, нарезать мелко: сырыми их не подавать.",
+        "Смешать яблоки с хлопьями, молоком и корицей, добавить 100 мл воды.",
+        "Запекать в форме около 30 минут до полной мягкости яблок и хлопьев.",
+        "Разделить на две порции; для хранения быстро охладить и убрать в холодильник не позднее двух часов."
+      ],
+      "substitutions": [
+        "Выбрать другой рецепт в том же приёме пищи: список покупок и заготовки пересчитаются."
+      ],
+      "fridgeHours": 48,
+      "freezable": true,
+      "storageSource": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+      "source": "https://www.bbcgoodfood.com/recipes/baked-banana-porridge",
+      "checkedAt": "2026-11-17",
+      "adaptation": "Авторская адаптация: количества и время — оценки трекера; источник поясняет способ приготовления.",
+      "video": null
+    },
+    {
+      "id": "porridge",
+      "name": "Овсяная каша с бананом",
+      "slots": [
+        "breakfast"
+      ],
+      "servings": 2,
+      "ingredients": [
+        {
+          "foodId": "oats",
+          "amount": 120,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "milk",
+          "amount": 300,
+          "unit": "ml",
+          "form": "raw"
+        },
+        {
+          "foodId": "banana",
+          "amount": 240,
+          "unit": "g",
+          "form": "raw"
+        }
+      ],
+      "activeMinutes": 5,
+      "passiveMinutes": 10,
+      "batchExtraMinutes": 3,
+      "maxBatchMeals": 2,
+      "resource": "hob",
+      "equipment": [
+        "hob"
+      ],
+      "steps": [
+        "В кастрюле смешать хлопья, молоко и 150 мл воды.",
+        "Довести до слабого кипения и готовить примерно 10 минут, периодически перемешивая.",
+        "Банан очистить и нарезать, распределить между двумя тарелками, добавить готовую кашу.",
+        "Если готовится заранее: быстро остудить порционно и хранить в холодильнике до указанного срока."
+      ],
+      "substitutions": [
+        "Выбрать другой рецепт в том же приёме пищи: список покупок и заготовки пересчитаются."
+      ],
+      "fridgeHours": 48,
+      "freezable": true,
+      "storageSource": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+      "source": "https://www.bbcgoodfood.com/recipes/perfect-porridge",
+      "checkedAt": "2026-11-17",
+      "adaptation": "Авторская адаптация: количества и время — оценки трекера; источник поясняет способ приготовления.",
+      "video": null
+    },
+    {
+      "id": "omelet",
+      "name": "Омлет с овощами и хлебом",
+      "slots": [
+        "breakfast"
+      ],
+      "servings": 2,
+      "ingredients": [
+        {
+          "foodId": "eggs",
+          "amount": 4,
+          "unit": "pcs",
+          "form": "raw"
+        },
+        {
+          "foodId": "cabbage",
+          "amount": 200,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "carrot",
+          "amount": 100,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "bread",
+          "amount": 120,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "oil",
+          "amount": 8,
+          "unit": "ml",
+          "form": "raw"
+        },
+        {
+          "foodId": "salt",
+          "amount": 1,
+          "unit": "g",
+          "form": "raw"
+        }
+      ],
+      "activeMinutes": 8,
+      "passiveMinutes": 5,
+      "batchExtraMinutes": 3,
+      "maxBatchMeals": 2,
+      "resource": "hob",
+      "equipment": [
+        "hob"
+      ],
+      "steps": [
+        "Капусту тонко нашинковать, морковь натереть. Хлеб разделить на две порции.",
+        "На сковороде с маслом прогреть овощи с 2–3 ложками воды до мягкости.",
+        "Яйца взбить вилкой с солью, залить овощи, накрыть крышкой.",
+        "Готовить на небольшом огне до полной плотности яйца, без жидких участков; подать с хлебом."
+      ],
+      "substitutions": [
+        "Выбрать другой рецепт в том же приёме пищи: список покупок и заготовки пересчитаются."
+      ],
+      "fridgeHours": 48,
+      "freezable": false,
+      "storageSource": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+      "source": "https://www.bbcgoodfood.com/recipes/basic-omelette",
+      "checkedAt": "2026-11-17",
+      "adaptation": "Авторская адаптация: количества и время — оценки трекера; источник поясняет способ приготовления.",
+      "video": null
+    },
+    {
+      "id": "cottage",
+      "name": "Творог с бананом и цельнозерновым хлебом",
+      "slots": [
+        "breakfast"
+      ],
+      "servings": 2,
+      "ingredients": [
+        {
+          "foodId": "cottage",
+          "amount": 400,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "banana",
+          "amount": 240,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "bread",
+          "amount": 100,
+          "unit": "g",
+          "form": "raw"
+        }
+      ],
+      "activeMinutes": 5,
+      "passiveMinutes": 0,
+      "batchExtraMinutes": 3,
+      "maxBatchMeals": 2,
+      "resource": null,
+      "equipment": [],
+      "steps": [
+        "Проверить срок годности и условия хранения творога на упаковке.",
+        "Банан очистить, нарезать. Творог разделить на две миски, добавить банан.",
+        "Подать с двумя порциями хлеба. Готовить непосредственно перед едой, собранные миски не заготавливать на неделю."
+      ],
+      "substitutions": [
+        "Выбрать другой рецепт в том же приёме пищи: список покупок и заготовки пересчитаются."
+      ],
+      "fridgeHours": 48,
+      "freezable": false,
+      "storageSource": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+      "source": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+      "checkedAt": "2026-11-17",
+      "adaptation": "Авторская комбинация без готовки. Ссылка — официальная памятка по холодильному хранению молочных продуктов, а не заимствованный рецепт.",
+      "video": null
+    },
+    {
+      "id": "chicken",
+      "name": "Курица без кожи с картофелем и овощами",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "servings": 2,
+      "ingredients": [
+        {
+          "foodId": "chicken",
+          "amount": 600,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "potato",
+          "amount": 500,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "carrot",
+          "amount": 200,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "cabbage",
+          "amount": 250,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "onion",
+          "amount": 100,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "oil",
+          "amount": 10,
+          "unit": "ml",
+          "form": "raw"
+        },
+        {
+          "foodId": "salt",
+          "amount": 2,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "paprika",
+          "amount": 2,
+          "unit": "g",
+          "form": "raw"
+        }
+      ],
+      "activeMinutes": 15,
+      "passiveMinutes": 45,
+      "batchExtraMinutes": 5,
+      "maxBatchMeals": 2,
+      "resource": "oven",
+      "equipment": [
+        "oven"
+      ],
+      "steps": [
+        "Духовку нагреть до 200 °C. С курицы снять кожу; разделить на небольшие куски, не мыть сырую птицу. Отдельно вымыть и нарезать овощи.",
+        "Сложить картофель, морковь и лук с курицей в форму, добавить масло, паприку, соль и несколько ложек воды.",
+        "Запекать около 45 минут, при необходимости дольше. Самый толстый кусок должен быть полностью готов: без розового мяса, сок прозрачный; при наличии термометра ориентироваться на 75 °C не менее 30 секунд.",
+        "Капусту тонко нарезать и протушить вместе с овощами под крышкой или фольгой до мягкости.",
+        "Разделить на две порции. Заготовки быстро остудить в небольших контейнерах, убрать в холод в течение 1–2 часов. Сырую птицу готовить на следующий день после закупки либо использовать подтверждённое безопасное хранение."
+      ],
+      "substitutions": [
+        "Выбрать другой рецепт в том же приёме пищи: список покупок и заготовки пересчитаются."
+      ],
+      "fridgeHours": 48,
+      "freezable": true,
+      "storageSource": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+      "source": "https://www.bbcgoodfood.com/recipes/one-tray-roast-chicken-dinner",
+      "checkedAt": "2026-11-17",
+      "adaptation": "Авторская адаптация: количества и время — оценки трекера; источник поясняет способ приготовления.",
+      "video": null
+    },
+    {
+      "id": "lentils",
+      "name": "Чечевица с овощами, картофелем и хлебом",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "servings": 2,
+      "ingredients": [
+        {
+          "foodId": "lentils",
+          "amount": 180,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "potato",
+          "amount": 350,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "carrot",
+          "amount": 200,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "cabbage",
+          "amount": 250,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "onion",
+          "amount": 100,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "bread",
+          "amount": 120,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "oil",
+          "amount": 10,
+          "unit": "ml",
+          "form": "raw"
+        },
+        {
+          "foodId": "salt",
+          "amount": 2,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "paprika",
+          "amount": 1,
+          "unit": "g",
+          "form": "raw"
+        }
+      ],
+      "activeMinutes": 12,
+      "passiveMinutes": 25,
+      "batchExtraMinutes": 4,
+      "maxBatchMeals": 2,
+      "resource": "hob",
+      "equipment": [
+        "hob"
+      ],
+      "steps": [
+        "Чечевицу промыть. Картофель и морковь нарезать маленькими кубиками, капусту и лук нашинковать.",
+        "В кастрюле прогреть лук с маслом, добавить остальные овощи, чечевицу, паприку и соль.",
+        "Влить 700–900 мл воды; варить на небольшом огне около 25 минут до мягкости чечевицы и картофеля, при необходимости долить воду.",
+        "Разделить на две порции, подать с хлебом. Для повторов готовить двойную норму в достаточно большой кастрюле.",
+        "Остатки быстро охладить порционно, накрыть и убрать в холодильник в течение 1–2 часов."
+      ],
+      "substitutions": [
+        "Выбрать другой рецепт в том же приёме пищи: список покупок и заготовки пересчитаются."
+      ],
+      "fridgeHours": 48,
+      "freezable": true,
+      "storageSource": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+      "source": "https://www.bbcgoodfood.com/recipes/red-lentil-carrot-soup",
+      "checkedAt": "2026-11-17",
+      "adaptation": "Авторская адаптация: количества и время — оценки трекера; источник поясняет способ приготовления.",
+      "video": null
+    },
+    {
+      "id": "beans",
+      "name": "Макароны с фасолью и томатами",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "servings": 2,
+      "ingredients": [
+        {
+          "foodId": "pasta",
+          "amount": 160,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "beans",
+          "amount": 240,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "tomato",
+          "amount": 400,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "carrot",
+          "amount": 100,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "onion",
+          "amount": 100,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "oil",
+          "amount": 10,
+          "unit": "ml",
+          "form": "raw"
+        },
+        {
+          "foodId": "salt",
+          "amount": 2,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "paprika",
+          "amount": 1,
+          "unit": "g",
+          "form": "raw"
+        }
+      ],
+      "activeMinutes": 14,
+      "passiveMinutes": 15,
+      "batchExtraMinutes": 4,
+      "maxBatchMeals": 2,
+      "resource": "hob",
+      "equipment": [
+        "hob"
+      ],
+      "steps": [
+        "Лук мелко нарезать, морковь натереть. Фасоль слить из банки и промыть; масса в рецепте — без жидкости.",
+        "В глубокой кастрюле прогреть овощи с маслом, добавить томаты, фасоль, паприку и соль.",
+        "Добавить макароны и 300–400 мл воды, варить под крышкой около 15 минут, помешивая, до готовности макарон; при необходимости доливать воду.",
+        "Разделить на две порции. Нужную порцию разогревать отдельно, оставшееся быстро убрать в холод; не хранить еду в открытой металлической банке."
+      ],
+      "substitutions": [
+        "Выбрать другой рецепт в том же приёме пищи: список покупок и заготовки пересчитаются."
+      ],
+      "fridgeHours": 48,
+      "freezable": true,
+      "storageSource": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+      "source": "https://www.bbcgoodfood.com/recipes/tomato-pepper-bean-one-pot",
+      "checkedAt": "2026-11-17",
+      "adaptation": "Авторская адаптация: количества и время — оценки трекера; источник поясняет способ приготовления.",
+      "video": null
+    },
+    {
+      "id": "potato-eggs",
+      "name": "Картофель с капустой и яйцом",
+      "slots": [
+        "lunch",
+        "dinner"
+      ],
+      "servings": 2,
+      "ingredients": [
+        {
+          "foodId": "potato",
+          "amount": 500,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "eggs",
+          "amount": 4,
+          "unit": "pcs",
+          "form": "raw"
+        },
+        {
+          "foodId": "cabbage",
+          "amount": 300,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "carrot",
+          "amount": 100,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "onion",
+          "amount": 100,
+          "unit": "g",
+          "form": "raw"
+        },
+        {
+          "foodId": "oil",
+          "amount": 10,
+          "unit": "ml",
+          "form": "raw"
+        },
+        {
+          "foodId": "salt",
+          "amount": 2,
+          "unit": "g",
+          "form": "raw"
+        }
+      ],
+      "activeMinutes": 16,
+      "passiveMinutes": 20,
+      "batchExtraMinutes": 4,
+      "maxBatchMeals": 2,
+      "resource": "hob",
+      "equipment": [
+        "hob"
+      ],
+      "steps": [
+        "Картофель нарезать небольшими кусочками, овощи нашинковать.",
+        "Тушить картофель и овощи с маслом и небольшим количеством воды под крышкой около 20 минут до мягкости.",
+        "Раздвинуть овощи, добавить яйца и прогреть до полной готовности белка и желтка.",
+        "Разделить на две порции; для повторов быстро охладить в отдельных контейнерах и хранить по общему правилу."
+      ],
+      "substitutions": [
+        "Выбрать другой рецепт в том же приёме пищи: список покупок и заготовки пересчитаются."
+      ],
+      "fridgeHours": 48,
+      "freezable": false,
+      "storageSource": "https://www.gov.uk/government/publications/how-to-chill-freeze-and-defrost-food-safely/how-to-chill-freeze-and-defrost-food-safely",
+      "source": "https://www.bbcgoodfood.com/recipes/healthy-egg-chips",
+      "checkedAt": "2026-11-17",
+      "adaptation": "Авторская адаптация: количества и время — оценки трекера; источник поясняет способ приготовления.",
+      "video": null
+    }
+  ]
+}

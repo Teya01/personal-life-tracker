@@ -1,0 +1,53 @@
+import {navigate} from './navigation';
+import {test,expect,type Page} from '@playwright/test';
+import {mkdir} from 'node:fs/promises';
+async function commit(page:Page,changes:unknown[],reload=true){
+ await expect(page.getByRole('status')).toContainText('Синхронизировано');
+ const result=await page.evaluate(async changes=>{const snapshot=await (await fetch('/api/snapshot')).json() as {revision:number};return (await fetch('/api/commit',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({opId:crypto.randomUUID(),baseRevision:snapshot.revision,changes})})).status;},changes);
+ expect(result).toBe(200);if(reload)await page.reload();else await page.evaluate(()=>window.dispatchEvent(new Event('focus')));await expect(page.getByRole('status')).toContainText('Синхронизировано');
+}
+const source=(id:string,date:string,kind:string,starts:string,ends:string,zone='Europe/Moscow')=>({id:'fixture:'+date+':'+starts.replace(':','')+':'+kind,kind:'source-event',revision:0,deleted:false,data:{sourceId:'fixture:'+date+':'+starts.replace(':','')+':'+kind,date,kind,starts,ends,timezone:zone,subject:id,group:2,url:'https://example.test'}});
+test('Сегодня, Неделя и Баланс: личные оценки, семейные исключения и доступное управление',async({page})=>{
+ test.setTimeout(150000);await page.clock.setFixedTime('2026-11-23T02:00:00Z');
+ const cdp=await page.context().newCDPSession(page);await cdp.send('WebAuthn.enable',{enableUI:false});await cdp.send('WebAuthn.addVirtualAuthenticator',{options:{protocol:'ctap2',transport:'internal',hasResidentKey:true,hasUserVerification:true,isUserVerified:true,automaticPresenceSimulation:true}});
+ await page.goto('/');await page.getByLabel('Одноразовое приглашение').fill(process.env.TRACKER_TEST_INVITATION!);await page.getByRole('button',{name:'Создать passkey',exact:true}).click();await page.getByRole('button',{name:'Я сохранила код'}).click();
+ await expect(page.getByRole('heading',{name:'Сегодня',exact:true})).toBeVisible();await expect(page.getByText('Asia/Novosibirsk',{exact:true})).toBeVisible();
+ await navigate(page,'Баланс');const career=page.getByRole('article',{name:'Карьера',exact:true});
+ await expect(career.getByText('Ещё нет оценки',{exact:true})).toBeVisible();await career.getByLabel('Личная оценка').fill('4');await career.getByRole('button',{name:'Сохранить оценку',exact:true}).click();await expect(career.getByText('4 / 10',{exact:true})).toBeVisible();
+ await page.getByLabel('Новая цель').fill('Собрать портфолио');await page.getByRole('button',{name:'Добавить цель',exact:true}).click();await expect(career.getByText('0 / 1',{exact:true})).toBeVisible();
+ await page.getByRole('button',{name:'Цель достигнута',exact:true}).click();await expect(career.getByText('1 / 1',{exact:true})).toBeVisible();await expect(career.getByText('4 / 10',{exact:true})).toBeVisible();
+ await expect(page.getByRole('status')).toContainText('Синхронизировано');await page.getByText('Настроить сферы и приоритеты',{exact:true}).click();const settings=page.getByRole('group',{name:'Сфера 1',exact:true});await settings.getByLabel('Желаемое состояние').fill('Работать спокойно');await settings.getByLabel('Приоритет следующей недели').check();await page.getByRole('button',{name:'Сохранить сферы и приоритеты',exact:true}).click();await expect(career).toContainText('Хочу: Работать спокойно');
+ await navigate(page,'Сегодня');await page.getByLabel('Название задачи').fill('Неделимая работа');await page.getByLabel('Оценка, минут').fill('180');await page.getByText('Параметры планирования',{exact:true}).click();await page.getByLabel('Можно делить на блоки').uncheck();await page.locator('.task-entry').getByLabel('Цель').selectOption({label:'Собрать портфолио'});await page.getByRole('button',{name:'Добавить задачу',exact:true}).click();
+ await navigate(page,'Неделя');await page.getByRole('button',{name:'Рассчитать неделю',exact:true}).click();const monday=page.getByRole('article',{name:'понедельник, 23 ноября',exact:true});
+ await expect(monday).toContainText('15:00–18:00');await monday.getByRole('button',{name:/Закрепить время/}).click();await expect(monday).toContainText('Время закреплено');
+ await monday.getByText('Перенести блок',{exact:true}).click();await monday.getByLabel('Новое начало').fill('2026-11-23T16:00');await monday.getByRole('button',{name:'Сохранить перенос',exact:true}).click();await expect(monday).toContainText('16:00–19:00');
+ await page.getByRole('button',{name:'Отменить пересчёт',exact:true}).click();await expect(monday).toContainText('15:00–18:00');
+ const sunday=page.getByRole('article',{name:'воскресенье, 29 ноября',exact:true});await expect(sunday).toContainText('Обзор недели · 30 мин.');
+ await monday.getByText('Защищённое время',{exact:true}).click();await monday.getByRole('checkbox',{name:'Семейный завтрак'}).check();await expect(monday).toContainText('09:30–10:00');await expect(monday.getByText('Завтрак · семья',{exact:true})).toHaveCount(1);
+ await navigate(page,'Баланс');await expect(page.getByRole('article',{name:'Карьера',exact:true}).getByText('4 / 10',{exact:true})).toBeVisible();
+ await commit(page,[source('Поздний семинар','2026-11-24','seminar','18:10','19:30'),source('Вечерняя лекция','2026-11-25','lecture','18:10','19:30'),source('Занятое утро','2026-11-26','mandatory','09:00','13:00','Asia/Novosibirsk'),source('Занятый вечер','2026-11-26','mandatory','22:00','01:00','Asia/Novosibirsk'),source('Семинар без окна','2026-11-26','seminar','18:10','19:30')]);
+ await navigate(page,'Неделя');await page.getByRole('button',{name:'Рассчитать неделю',exact:true}).click();
+ const tuesday=page.getByRole('article',{name:'вторник, 24 ноября',exact:true});await tuesday.getByText('Защищённое время',{exact:true}).click();await expect(tuesday).toContainText('Семья · перенос из-за семинара');await expect(tuesday).toContainText('60 мин.');
+ const wednesday=page.getByRole('article',{name:'среда, 25 ноября',exact:true});await wednesday.getByText('Защищённое время',{exact:true}).click();await expect(wednesday).toContainText('22:00–23:00');await expect(wednesday).not.toContainText('Семья · перенос');
+ await expect(page.getByText(/26.11.2026 — Нет целого часа для семьи/)).toBeVisible();
+ await navigate(page,'Сегодня');await mkdir('.local/qa',{recursive:true});await page.screenshot({path:'.local/qa/today-desktop-task8.png',fullPage:false});await navigate(page,'Неделя');
+ await page.setViewportSize({width:390,height:844});expect(await page.locator('.week-grid').evaluate(el=>getComputedStyle(el).gridTemplateColumns.split(' ').length)).toBe(1);expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ await mkdir('.local/qa',{recursive:true});await page.screenshot({path:'.local/qa/week-mobile-task8.png',fullPage:false});
+ // A move draft must keep its starting revision when another device changes the plan.
+ await monday.getByText('Перенести блок',{exact:true}).click();await monday.getByLabel('Новое начало').fill('2026-11-23T17:00');
+ const remotePlan=await page.evaluate(async()=>{const snapshot=await (await fetch('/api/snapshot')).json() as {entities:{id:string;data:{title?:string;result:{blocks:{taskId:string;start:string;end:string}[]}}}[]};const p=snapshot.entities.find(e=>e.id==='active-plan')!;const task=snapshot.entities.find(e=>e.data.title==='Неделимая работа')!,block=p.data.result.blocks.find(b=>b.taskId===task.id)!;block.start='2026-11-23T09:00:00.000Z';block.end='2026-11-23T12:00:00.000Z';return p;});
+ await commit(page,[remotePlan],false);await expect(monday).toContainText('16:00–19:00');await monday.getByRole('button',{name:'Сохранить перенос',exact:true}).click();
+ await expect.soft(page.getByRole('heading',{name:'Нужно выбрать версию'})).toBeVisible({timeout:2000});
+ if(await page.getByRole('button',{name:'Принять версию сервера',exact:true}).isVisible())await page.getByRole('button',{name:'Принять версию сервера',exact:true}).click();
+ await navigate(page,'Сегодня');await page.clock.setFixedTime('2026-11-23T13:00:00Z');await page.getByRole('button',{name:'Обновить время',exact:true}).click();await expect(page.getByText('Требует уточнения',{exact:true}).first()).toBeVisible();
+ await page.getByRole('button',{name:'Уточнить факт «Неделимая работа»',exact:true}).click();await page.getByLabel('Осталось, минут',{exact:true}).fill('10');
+ const remoteTask=await page.evaluate(async()=>{const snapshot=await (await fetch('/api/snapshot')).json() as {entities:{kind:string;data:{title:string;remaining:number;state:string}}[]};const t=snapshot.entities.find(e=>e.kind==='task'&&e.data.title==='Неделимая работа')!;t.data.remaining=0;t.data.state='done';return t;});
+ await commit(page,[remoteTask],false);await expect(page.getByRole('button',{name:'Уточнить факт «Неделимая работа»',exact:true})).toHaveCount(0);await page.getByRole('button',{name:'Сохранить факт',exact:true}).click();
+ await expect.soft(page.getByRole('heading',{name:'Нужно выбрать версию'})).toBeVisible({timeout:2000});
+ const remainingOnServer=await page.evaluate(async()=>{const s=await (await fetch('/api/snapshot')).json() as {entities:{kind:string;data:{title:string;remaining:number}}[]};return s.entities.find(e=>e.kind==='task'&&e.data.title==='Неделимая работа')!.data.remaining;});expect.soft(remainingOnServer).toBe(0);
+ if(await page.getByRole('button',{name:'Принять версию сервера',exact:true}).isVisible())await page.getByRole('button',{name:'Принять версию сервера',exact:true}).click();
+ await expect(page.locator('.daily-timeline').getByText('Завершено',{exact:true})).toBeVisible();
+ await navigate(page,'Неделя');await page.getByLabel('Неделя с понедельника').fill('2026-11-30');await page.getByRole('button',{name:'Рассчитать неделю',exact:true}).click();
+ await navigate(page,'Сегодня');await expect(page.locator('.daily-timeline').getByText('Семья',{exact:true})).toBeVisible();
+ await navigate(page,'Баланс');await page.getByLabel('Отчёт за неделю').fill('2026-11-23');await expect(page.locator('.balance-intro')).toContainText('План задач: 390 мин.');await page.screenshot({path:'.local/qa/balance-mobile-task8.png',fullPage:false});expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});

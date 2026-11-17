@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.wrangler/
+.local/
+.superpowers/
+.worktrees/
+coverage/
+playwright-report/
+test-results/
+.dev.vars
+.env
+.env.*
+!.env.example
+.DS_Store

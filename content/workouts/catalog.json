@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "checkedAt": "2026-11-17",
+  "sources": [
+    "https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/warm-up-cool-down",
+    "https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/"
+  ],
+  "notes": "Ролики на английском; русская текстовая альтернатива доступна без сети. Длительность сверена по lengthSeconds, доступность — playabilityStatus OK на дату проверки; воспроизведение в сети пользователя не гарантируется. Умеренный темп: можно разговаривать; при необходимости выбрать мягкий режим или пропуск. При боли или головокружении остановиться.",
+  "workouts": [
+    {
+      "id": "dance-keoni",
+      "name": "Танцы без прыжков",
+      "title": "20-Min DANCE Workout with MOM • Keoni Tamayo • Workout #266",
+      "kind": "dance",
+      "author": "Reps To The Rhythm / Keoni Tamayo",
+      "url": "https://www.youtube.com/watch?v=WRD6nskR5dU",
+      "source": "https://www.youtube.com/watch?v=WRD6nskR5dU",
+      "videoSeconds": 1197,
+      "videoMinutes": 19.95,
+      "totalMinutes": 30,
+      "parts": [
+        5,
+        20,
+        5
+      ],
+      "level": "Начальный",
+      "equipment": [
+        "Свободное место"
+      ],
+      "checkedAt": "2026-11-17",
+      "playability": "OK",
+      "steps": [
+        "0–5 мин: спокойно шагать на месте, плавно подключить руки и плечи, постепенно увеличить темп.",
+        "5–25 мин: повторять простые шаги вправо/влево и касания носком; чередовать по 2 минуты с лёгким шагом. Без прыжков, небольшая удобная амплитуда. Вместо текста можно открыть ролик 19:57.",
+        "25–30 мин: постепенно замедлить шаг, расслабить плечи, спокойно дышать. Не останавливаться резко."
+      ]
+    },
+    {
+      "id": "yoga-adriene",
+      "name": "Йога с основ",
+      "title": "10-Minute Yoga For Beginners | Start Yoga Here...",
+      "kind": "yoga",
+      "author": "Yoga With Adriene / Adriene Mishler",
+      "url": "https://www.youtube.com/watch?v=j7rKKpwdXNE",
+      "source": "https://yogawithadriene.com/10-minute-yoga-for-beginners/",
+      "videoSeconds": 736,
+      "videoMinutes": 12.266666666666667,
+      "totalMinutes": 30,
+      "parts": [
+        5,
+        13,
+        7,
+        5
+      ],
+      "level": "Начальный",
+      "equipment": [
+        "Нескользящая поверхность",
+        "Полотенце по желанию"
+      ],
+      "checkedAt": "2026-11-17",
+      "playability": "OK",
+      "steps": [
+        "0–5 мин: мягкая ходьба и небольшие движения плечами, постепенно подготовиться к занятию.",
+        "5–18 мин: видео 12:16 с запасом на удобное положение. Текстовая альтернатива: стоя ровно, спокойные подъёмы рук, мягкие повороты плеч, перенос веса между стопами; двигаться без боли и не задерживать дыхание.",
+        "18–25 мин: повторить только удобные знакомые движения в медленном темпе, чередуя с паузами. Сложные позы не обязательны.",
+        "25–30 мин: спокойный шаг с замедлением и расслабление; растяжение без боли и пружинящих движений."
+      ]
+    }
+  ]
+}

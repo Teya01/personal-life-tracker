@@ -1,0 +1,10 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE IF NOT EXISTS provisioning(id INTEGER PRIMARY KEY CHECK(id=1),token_hash TEXT NOT NULL,used_by TEXT);
+CREATE TABLE IF NOT EXISTS owners(id TEXT PRIMARY KEY,slot INTEGER NOT NULL DEFAULT 1 UNIQUE CHECK(slot=1),user_id TEXT NOT NULL,revision INTEGER NOT NULL DEFAULT 0,min_revision INTEGER NOT NULL DEFAULT 0,recovery_hash TEXT NOT NULL,auth_guard TEXT,write_guard TEXT);
+CREATE TABLE IF NOT EXISTS credentials(id TEXT PRIMARY KEY,owner_id TEXT NOT NULL REFERENCES owners(id),public_key TEXT NOT NULL,counter INTEGER NOT NULL,transports TEXT NOT NULL,auth_guard TEXT);
+CREATE TABLE IF NOT EXISTS sessions(token_hash TEXT PRIMARY KEY,owner_id TEXT NOT NULL REFERENCES owners(id),expires INTEGER NOT NULL);
+CREATE INDEX IF NOT EXISTS sessions_expiry ON sessions(expires);
+CREATE TABLE IF NOT EXISTS challenges(id TEXT PRIMARY KEY,challenge TEXT NOT NULL,purpose TEXT NOT NULL,grant_kind TEXT NOT NULL,grant_hash TEXT NOT NULL,owner_id TEXT NOT NULL,user_id TEXT NOT NULL,expires INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS entities(owner_id TEXT NOT NULL REFERENCES owners(id),id TEXT NOT NULL,kind TEXT NOT NULL,revision INTEGER NOT NULL,deleted INTEGER NOT NULL,body TEXT NOT NULL,PRIMARY KEY(owner_id,id));
+CREATE INDEX IF NOT EXISTS entity_revision ON entities(owner_id,revision);
+CREATE TABLE IF NOT EXISTS operations(owner_id TEXT NOT NULL REFERENCES owners(id),op_id TEXT NOT NULL,payload_hash TEXT NOT NULL,revision INTEGER NOT NULL,PRIMARY KEY(owner_id,op_id));

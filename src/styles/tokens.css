@@ -1,0 +1,24 @@
+@font-face{font-family:'Editorial Serif';src:url('../assets/fonts/LiberationSerif-Regular.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Editorial Serif';src:url('../assets/fonts/LiberationSerif-Italic.woff2') format('woff2');font-style:italic;font-weight:400;font-display:swap}
+:root {
+  --paper:#E8EEE5;
+  --ink:#1F2922;
+  --accent:#284131;
+  --muted:#687969;
+  --muted-text:#4F5D51;
+  --surface:#FAF9F2;
+  --line:#B4C1B3;
+  --control-line:#687969;
+  --wine:var(--accent);
+  --font-body:Arial,Helvetica,sans-serif;
+  --font-display:'Editorial Serif','Bodoni 72',Didot,Georgia,serif;
+  --space:1.5rem;
+  font-family:var(--font-body);
+  font-synthesis:none;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.55;
+  -webkit-text-size-adjust:100%;
+  text-size-adjust:100%;
+  color-scheme:light;
+}

@@ -1,0 +1,12 @@
+{
+  "name": "personal-life-tracker",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-11-16",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {"directory": "dist/client", "binding": "ASSETS", "not_found_handling": "single-page-application", "run_worker_first": ["/api/*", "/auth/*"]},
+  "d1_databases": [{"binding": "DB", "database_name": "personal-tracker-local", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "worker/migrations"}],
+  "durable_objects": {"bindings": [{"name": "OWNER", "class_name": "OwnerService"}]},
+  "exports": {"OwnerService": {"type": "durable-object", "storage": "sqlite"}},
+  "vars": {"APP_ORIGIN": "http://localhost:5173", "RP_ID": "localhost"},
+  "observability": {"enabled": true, "traces": {"enabled": true, "head_sampling_rate": 0.05}}
+}

@@ -1,0 +1,16 @@
+import type {Profile} from './profile';
+export type {Profile};
+export type Json=null|boolean|number|string|Json[]|{[key:string]:Json};
+export type Entity={id:string;kind:string;revision:number;deleted:boolean;data:Json};
+export type Mutation={opId:string;baseRevision:number;changes:Entity[]};
+export type CommitResult={ok:true;revision:number}|{ok:false;revision:number;conflict:Entity[]};
+export type Block={id:string;taskId:string;start:string;end:string;locked:boolean;state?:'planned'|'doing'|'done'|'needs-review'};
+export type Task={id:string;minutes:number;remaining:number;priority:number;deadline:string|null;splittable:boolean;minBlock:number;dependsOn:string[];state:'todo'|'doing'|'done'|'submitted'|'needs-review';category?:string;workflow?:'activity'|'learning';urgent?:boolean;actualMinutes?:number;desiredWindow?:{date?:string;start:string;end:string};blockedReason?:string;notBefore?:string;passiveAfter?:{resource:string;minutes:number};completedAt?:string;readyAt?:string;routineRef?:string;beforeRoutine?:string;readyWithinMinutes?:number;sourceRef?:{type:'lecture'|'homework';id:string}};
+export type Window={start:string;end:string;kind:'work'|'personal'|'reserve'};
+export type ProtectedTime={id:string;date:string;start:string;end:string;kind:string;label:string};
+export type PlanConflict={date:string;reason:string;ids:string[]};
+export type PlanInput={profile:Profile;tasks:Task[];locked:Block[];now:string;events?:SourceEvent[];previous?:Block[];removedTaskIds?:string[];previousProtection?:ProtectedTime[];weekStart?:string;routines?:ProtectedTime[]};
+export type PlanResult={blocks:Block[];unplaced:{taskId:string;minutes:number;reason:string}[];windows:Window[];protected:ProtectedTime[];conflicts:PlanConflict[]};
+export type SourceProvenance={bookId:string;gid:string;cell:string;sourceDate:string;timezone:string;checkedAt:string;confidence:'high'|'review'};
+export type SourceEvent={sourceId:string;date:string;timezone:string;starts:string;ends:string;subject:string;group:number|null;kind:'lecture'|'seminar'|'mandatory';url:string;recordingUrl?:string|null;provenance?:SourceProvenance;seriesKey?:string;occurrenceCount?:number;selected?:boolean};
+export type Reminder={id:string;entityId:string;entityRevision:number;kind:'task'|'homework'|'attempt';due:string;relevantUntil:string;status:string};

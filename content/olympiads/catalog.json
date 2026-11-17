@@ -1,0 +1,844 @@
+{
+  "version": 1,
+  "season": "2026/27",
+  "checkedAt": "2026-11-16T18:56:38.853Z",
+  "timezone": "Europe/Moscow",
+  "timetableUrl": "https://yandex.ru/profi/first_stage/timetable",
+  "materialsUrl": "https://yandex.ru/profi/first_stage",
+  "checklistUrl": "https://yandex.ru/profi/first_stage/checklist",
+  "directions": [
+    {
+      "id": "business_informatics",
+      "name": "Бизнес-информатика",
+      "category": "Специализированная",
+      "organizer": "НИУ ВШЭ",
+      "priority": false,
+      "level": "Диагностика и основы",
+      "durationMinutes": 180,
+      "multiDay": false,
+      "hardStop": null,
+      "finishAfterWindow": true,
+      "windows": [
+        {
+          "start": "2026-11-16T21:00:00.000Z",
+          "end": "2026-11-17T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-20T21:00:00.000Z",
+          "end": "2026-11-21T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-22T21:00:00.000Z",
+          "end": "2026-11-23T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-28T21:00:00.000Z",
+          "end": "2026-11-29T20:59:00.000Z"
+        }
+      ],
+      "format": "10 задач, 100 баллов. Подготовка: реляционные БД, Java, защита данных, кодирование информации, UML/BPMN, бизнес-процессы и внедрение ИС.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/1ecec017-cb76-484d-ab30-d19d51635315/%D0%9D%D0%98%D0%A3_%D0%92%D0%A8%D0%AD_-_%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_%D1%81%D0%BF%D0%B5%D1%86_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf",
+        "sha256": "6f70bd7b35e3b9c18f774bf91ab148d302e5f5b837fef7f9bf81872d2c91db94",
+        "bytes": 271292
+      },
+      "demo": {
+        "label": "Специализированная Демоверсия",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/1ecec017-cb76-484d-ab30-d19d51635315/%D0%9D%D0%98%D0%A3_%D0%92%D0%A8%D0%AD_-_%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf"
+      },
+      "communities": [],
+      "additional": [
+        {
+          "label": "Специализированная Дополнительные материалы к демоверсии",
+          "url": "https://admin.profi.yandex.ru/profi/shared-docs/1ecec017-cb76-484d-ab30-d19d51635315/%D0%9D%D0%98%D0%A3_%D0%92%D0%A8%D0%AD_-_%D0%91%D0%B8%D0%B7%D0%BD%D0%B5%D1%81-%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_%D0%B4%D0%BE%D0%BF._%D0%BA_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F_-_%D0%97%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_2_%D0%BC%D0%B0%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0.zip"
+        }
+      ],
+      "courseUrl": "https://yandex.ru/profi/courses/business_informatics",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Основы: Бизнес-информатика",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Инструменты и типовые задания",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "Тренировочный разбор демоверсии",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "Учебный пробник и ошибки",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "id": "government",
+      "name": "Государственное и муниципальное управление",
+      "category": "Специализированная",
+      "organizer": "РАНХиГС",
+      "priority": false,
+      "level": "Диагностика и основы",
+      "durationMinutes": 60,
+      "multiDay": false,
+      "hardStop": null,
+      "finishAfterWindow": true,
+      "windows": [
+        {
+          "start": "2026-11-26T07:00:00.000Z",
+          "end": "2026-11-26T12:00:00.000Z"
+        },
+        {
+          "start": "2026-11-29T07:00:00.000Z",
+          "end": "2026-11-29T12:00:00.000Z"
+        }
+      ],
+      "format": "25 вопросов по видеокейсам, по 4 балла; максимум 100. Практика применения знаний в ситуациях государственной и муниципальной службы.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/044d909c-20ce-4f19-97bc-133d7e6cad40/%D0%A0%D0%90%D0%9D%D0%A5%D0%B8%D0%93%D0%A1_-_%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D0%B5_%D0%B8_%D0%BC%D1%83%D0%BD%D0%B8%D1%86%D0%B8%D0%BF%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_-_%D1%81%D0%BF%D0%B5%D1%86_%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B8_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf",
+        "sha256": "97da04e03049f6808b999ddc3739fa2747fbdef00866bc5aa30f0ec6f3ff6461",
+        "bytes": 108285
+      },
+      "demo": {
+        "label": "Демоверсия для обеих категорий",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/91a82c63-1ca1-4370-9965-4ba92fb12c6d/%D0%94%D0%B5%D0%BC%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82_%D0%93%D0%9C%D0%A3.pdf"
+      },
+      "communities": [
+        {
+          "label": "Чат в МАКС",
+          "url": "https://max.ru/join/QEP0jaEYwgCGaN-mUYprKDIzL2qsToCfw9hVy8qpdRE"
+        }
+      ],
+      "additional": [],
+      "courseUrl": "https://yandex.ru/profi/courses/government",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Основы: Государственное и муниципальное управление",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Инструменты и типовые задания",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "Тренировочный разбор демоверсии",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "Учебный пробник и ошибки",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "id": "innovative_business",
+      "name": "Инновационное предпринимательство",
+      "category": "Специализированная",
+      "organizer": "Томский политехнический университет",
+      "priority": false,
+      "level": "Диагностика и основы",
+      "durationMinutes": 90,
+      "multiDay": false,
+      "hardStop": null,
+      "finishAfterWindow": true,
+      "windows": [
+        {
+          "start": "2026-11-13T21:00:00.000Z",
+          "end": "2026-11-29T20:59:00.000Z"
+        }
+      ],
+      "format": "100 баллов; в описании демоверсии 25 заданий: 10 базовых, 10 по инструментам, 5 мини-кейсов, веса 20/40/40. Темы: инновации, стратегии, бизнес-модели, экосистемы, управление продуктом и финансирование. Это описание демонстрационного формата, не гарантия идентичности реального варианта.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/7c18a008-ead7-4c07-aa9a-a56aca1525bb/%D0%A2%D0%9F%D0%A3_-_%D0%98%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B5_%D0%BF%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE_-_%D1%81%D0%BF%D0%B5%D1%86_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf",
+        "sha256": "6cf3cfe35178908192f5abb6dfbefa310fee6c81175a52ee7c32042503b0be96",
+        "bytes": 124718
+      },
+      "demo": {
+        "label": "Специализированная Демоверсия",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/7c18a008-ead7-4c07-aa9a-a56aca1525bb/%D0%A2%D0%9F%D0%A3_-_%D0%98%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B5_%D0%BF%D1%80%D0%B5%D0%B4%D0%BF%D1%80%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE_-_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf"
+      },
+      "communities": [
+        {
+          "label": "Чат ВКонтакте",
+          "url": "https://vk.me/join/Im0eA2V9LoEQmByi/2GnqDJauPui_kxDvIY="
+        }
+      ],
+      "additional": [],
+      "courseUrl": "https://yandex.ru/profi/courses/innovative_business",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Основы: Инновационное предпринимательство",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Инструменты и типовые задания",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "Тренировочный разбор демоверсии",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "Учебный пробник и ошибки",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Информационная и кибербезопасность",
+      "category": "Специализированная",
+      "organizer": "Университет ИТМО",
+      "priority": false,
+      "level": "Диагностика и основы",
+      "durationMinutes": 240,
+      "multiDay": false,
+      "hardStop": null,
+      "finishAfterWindow": true,
+      "windows": [
+        {
+          "start": "2026-11-24T21:00:00.000Z",
+          "end": "2026-11-25T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-25T21:00:00.000Z",
+          "end": "2026-11-26T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-26T21:00:00.000Z",
+          "end": "2026-11-27T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-27T21:00:00.000Z",
+          "end": "2026-11-28T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-28T21:00:00.000Z",
+          "end": "2026-11-29T20:59:00.000Z"
+        }
+      ],
+      "format": "6 практических классов, 100 баллов: криптография; форензика и сеть; Web; Reverse/PWN; безопасность ИИ; аппаратная безопасность. Веса 16/17/17/17/17/16. Точная последовательность символов ответа; неверный ответ — 0. Учебная практика проводится на специально предоставленных тренировочных данных.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/4f71eefa-ed47-404d-a37a-2d4e8dbfe1e6/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_%D0%98%D0%A2%D0%9C%D0%9E_-_%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D0%B8_%D0%BA%D0%B8%D0%B1%D0%B5%D1%80%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C_-_%D1%81%D0%BF%D0%B5%D1%86_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf",
+        "sha256": "d655e81d5de32d9a009c52d7199dc1fb2edbbc8ea8605d88bd13ab9b4bcdace7",
+        "bytes": 161293
+      },
+      "demo": {
+        "label": "Специализированная Демоверсия",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/4f71eefa-ed47-404d-a37a-2d4e8dbfe1e6/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_%D0%98%D0%A2%D0%9C%D0%9E_-_%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D0%B8_%D0%BA%D0%B8%D0%B1%D0%B5%D1%80%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C_-_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf"
+      },
+      "communities": [
+        {
+          "label": "Чат ВКонтакте",
+          "url": "https://vk.me/join/AZQ1d2n8PBwIoL8eDssChmZM"
+        }
+      ],
+      "additional": [],
+      "courseUrl": "https://yandex.ru/profi/courses/cybersecurity",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Основы: Информационная и кибербезопасность",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Инструменты и типовые задания",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "Тренировочный разбор демоверсии",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "Учебный пробник и ошибки",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "Искусственный интеллект",
+      "category": "Специализированная",
+      "organizer": "МФТИ",
+      "priority": true,
+      "level": "С основ",
+      "durationMinutes": 2880,
+      "multiDay": true,
+      "hardStop": "2026-11-29T20:59:00.000Z",
+      "finishAfterWindow": false,
+      "windows": [
+        {
+          "start": "2026-11-19T21:00:00.000Z",
+          "end": "2026-11-29T20:59:00.000Z"
+        }
+      ],
+      "format": "14 задач, 100 баллов: 5 на математические основы по 5 баллов, 5 алгоритмических по 7, 4 на методы ИИ и реальные данные по 10. Есть разные правила числа посылок для разных типов задач. Готовиться к математике, алгоритмам, Python и анализу данных.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/71c49ef0-d81e-4c57-81b0-e8401b2fbf6a/%D0%9C%D0%A4%D0%A2%D0%98_-_%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B8%CC%86_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_-_%D1%81%D0%BF%D0%B5%D1%86_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf",
+        "sha256": "4f92b421e5aa61454e7deb242684f7d836d26815ed015d8068a9801a57351ce1",
+        "bytes": 119946
+      },
+      "demo": {
+        "label": "Специализированная Демоверсия",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/71c49ef0-d81e-4c57-81b0-e8401b2fbf6a/%D0%9C%D0%A4%D0%A2%D0%98_-_%D0%98%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B8%CC%86_%D0%B8%D0%BD%D1%82%D0%B5%D0%BB%D0%BB%D0%B5%D0%BA%D1%82_-_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf"
+      },
+      "communities": [
+        {
+          "label": "Чат в Телеграм",
+          "url": "https://t.me/+XHTWSPSFk6diNjAy"
+        },
+        {
+          "label": "Чат ВКонтакте",
+          "url": "https://vk.me/join/NhsrGiON7lAmhP9u7XSeH1ydGTDkD5j3kBw="
+        }
+      ],
+      "additional": [],
+      "courseUrl": "https://yandex.ru/profi/courses/ai",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Математические основы: векторы и производные",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Алгоритмы и Python",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "Данные и проверка качества",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "Базовые модели и метрики",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-4",
+          "title": "Тренировочные задачи и разбор",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "id": "creative_industry",
+      "name": "Креативные индустрии",
+      "category": "Специализированная",
+      "organizer": "МГИК",
+      "priority": false,
+      "level": "Диагностика и основы",
+      "durationMinutes": 120,
+      "multiDay": false,
+      "hardStop": null,
+      "finishAfterWindow": true,
+      "windows": [
+        {
+          "start": "2026-11-16T21:00:00.000Z",
+          "end": "2026-11-17T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-25T21:00:00.000Z",
+          "end": "2026-11-26T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-27T21:00:00.000Z",
+          "end": "2026-11-28T20:59:00.000Z"
+        }
+      ],
+      "format": "Указаны 25 заданий, практика и кейсы; точную структуру следует сверять с демоверсией. Темы: креативное предпринимательство, культура, цифровые технологии, право, экономика и управление. Для открытых ответов важны полнота и аргументация.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/4f0fdc92-2a95-48f6-8056-37bc015cac39/%D0%9C%D0%93%D0%98%D0%9A_-_%D0%9A%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5_%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D0%B8_-_%D1%81%D0%BF%D0%B5%D1%86_%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B8_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf",
+        "sha256": "ccc6fcceda33b067a5f381d1f3737e42af0691584ffef6a1e1af4eb13f6d9227",
+        "bytes": 122572
+      },
+      "demo": {
+        "label": "Специализированная Демоверсия",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/4f0fdc92-2a95-48f6-8056-37bc015cac39/%D0%9C%D0%93%D0%98%D0%9A_-_%D0%9A%D1%80%D0%B5%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5_%D0%B8%D0%BD%D0%B4%D1%83%D1%81%D1%82%D1%80%D0%B8%D0%B8_-_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf"
+      },
+      "communities": [
+        {
+          "label": "Чат ВКонтакте",
+          "url": "https://vk.me/join/DmeIDh_p6RQtstF3SNh82_4CPxsEnZN9iz0="
+        }
+      ],
+      "additional": [],
+      "courseUrl": "https://yandex.ru/profi/courses/creative_industry",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Основы: Креативные индустрии",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Инструменты и типовые задания",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "Тренировочный разбор демоверсии",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "Учебный пробник и ошибки",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "name": "Математика",
+      "category": "Специализированная",
+      "organizer": "МФТИ",
+      "priority": false,
+      "level": "Диагностика и основы",
+      "durationMinutes": 4320,
+      "multiDay": true,
+      "hardStop": "2026-11-29T20:59:00.000Z",
+      "finishAfterWindow": false,
+      "windows": [
+        {
+          "start": "2026-11-13T07:00:00.000Z",
+          "end": "2026-11-29T20:59:00.000Z"
+        }
+      ],
+      "format": "10 задач по 10 баллов; только ответы, неверный — 0. Анализ, аналитическая геометрия, линейная алгебра, комбинаторика, вероятность, дифференциальные уравнения и комплексный анализ. Уровень магистратуры/специалитета.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/bffda2fb-7c63-4286-9a10-536a795a85e0/%D0%9C%D0%A4%D0%A2%D0%98_-_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_%D1%81%D0%BF%D0%B5%D1%86_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf",
+        "sha256": "f9e1f4983ae9290087bba0de87e9f44279f7b7b5990fdb03635de34322d0212e",
+        "bytes": 109996
+      },
+      "demo": {
+        "label": "Специализированная Демоверсия",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/bffda2fb-7c63-4286-9a10-536a795a85e0/%D0%9C%D0%A4%D0%A2%D0%98_-_%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf"
+      },
+      "communities": [
+        {
+          "label": "Чат в Телеграм",
+          "url": "https://t.me/+XwkvdO3ugrZlYWQy"
+        },
+        {
+          "label": "Чат ВКонтакте",
+          "url": "https://vk.me/join/u2osLbmtAsVR3YqlVhipEG58b_05zfog3_I="
+        }
+      ],
+      "additional": [],
+      "courseUrl": "https://yandex.ru/profi/courses/math",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Основы: Математика",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Инструменты и типовые задания",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "Тренировочный разбор демоверсии",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "Учебный пробник и ошибки",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "id": "product_management",
+      "name": "Продуктовый менеджмент в цифровом бизнесе",
+      "category": "Специализированная",
+      "organizer": "Университет ИТМО",
+      "priority": true,
+      "level": "С основ",
+      "durationMinutes": 90,
+      "multiDay": false,
+      "hardStop": null,
+      "finishAfterWindow": true,
+      "windows": [
+        {
+          "start": "2026-11-17T21:00:00.000Z",
+          "end": "2026-11-18T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-22T21:00:00.000Z",
+          "end": "2026-11-23T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-25T21:00:00.000Z",
+          "end": "2026-11-26T20:59:00.000Z"
+        }
+      ],
+      "format": "Объединённый PDF содержит демоверсию и спецификацию: 10 задач, 100 баллов. Темы: ARPU, LTV/CAC, retention/churn, конверсия, JTBD и приоритизация. Веса заданий 11/12/9/8/7/11/6/8/11/17.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/428fef23-640f-4d2d-947d-6d5596ddf11c/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_%D0%98%D0%A2%D0%9C%D0%9E_%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2%D1%8B%D0%B8%CC%86_%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82_%D0%B2_%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE%D0%BC_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B5_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86.pdf",
+        "sha256": "e1f77c416be0c328dae2e6a0f4ec92bed74caf68b4a2620af5dc793f5e3efc71",
+        "bytes": 299650
+      },
+      "demo": {
+        "label": "Специализированная Спецификация и демоверсия",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/428fef23-640f-4d2d-947d-6d5596ddf11c/%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_%D0%98%D0%A2%D0%9C%D0%9E_%D0%9F%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%B2%D1%8B%D0%B8%CC%86_%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82_%D0%B2_%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE%D0%BC_%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B5_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86.pdf"
+      },
+      "communities": [
+        {
+          "label": "Чат ВКонтакте",
+          "url": "https://vk.me/join/SsfnQZ0tNnmlDzcEiwZs3NSgRoaJl1x_qs0="
+        }
+      ],
+      "additional": [],
+      "courseUrl": "https://yandex.ru/profi/courses/product_management",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Что такое цифровой продукт и ценность",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Пользователь и JTBD",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "Воронка, retention и churn",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "ARPU, CAC, LTV и экономика",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-4",
+          "title": "Приоритизация и тренировочный кейс",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "id": "project_management",
+      "name": "Проектный менеджмент",
+      "category": "Специализированная",
+      "organizer": "Финансовый университет",
+      "priority": false,
+      "level": "Диагностика и основы",
+      "durationMinutes": 90,
+      "multiDay": false,
+      "hardStop": null,
+      "finishAfterWindow": true,
+      "windows": [
+        {
+          "start": "2026-11-17T21:00:00.000Z",
+          "end": "2026-11-18T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-27T21:00:00.000Z",
+          "end": "2026-11-28T20:59:00.000Z"
+        }
+      ],
+      "format": "40 заданий, 100 баллов: один ответ — 8 заданий, несколько ответов — 16, термин — 4, порядок — 4, соответствие — 4, расчёт — 4. Веса блоков 8/32/12/12/16/20; подготовка по управлению проектами.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/a5c119cd-1da2-4f0b-97ce-93fa52be4f69/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D1%8B%D0%B8%CC%86_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_-_%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D1%8B%D0%B8%CC%86_%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82_-_%D1%81%D0%BF%D0%B5%D1%86_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf",
+        "sha256": "27795b336eda977bb8287635611a7c2e8fd3f29fcd68dc426a1e9a853250b2ca",
+        "bytes": 110774
+      },
+      "demo": {
+        "label": "Специализированная Демоверсия",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/a5c119cd-1da2-4f0b-97ce-93fa52be4f69/%D0%A4%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D0%BE%D0%B2%D1%8B%D0%B8%CC%86_%D1%83%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%82%D0%B5%D1%82_-_%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%BD%D1%8B%D0%B8%CC%86_%D0%BC%D0%B5%D0%BD%D0%B5%D0%B4%D0%B6%D0%BC%D0%B5%D0%BD%D1%82_-_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf"
+      },
+      "communities": [
+        {
+          "label": "Чат в ВКонтакте",
+          "url": "https://vk.me/join/Vehsq7d3SWIoWYlhjmXfWavYd4ucB0HVmT8="
+        }
+      ],
+      "additional": [],
+      "courseUrl": "https://yandex.ru/profi/courses/project_management",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Основы: Проектный менеджмент",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Инструменты и типовые задания",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "Тренировочный разбор демоверсии",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "Учебный пробник и ошибки",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "id": "pr",
+      "name": "Реклама и связи с общественностью",
+      "category": "Специализированная",
+      "organizer": "Казанский федеральный университет",
+      "priority": false,
+      "level": "Диагностика и основы",
+      "durationMinutes": 180,
+      "multiDay": false,
+      "hardStop": null,
+      "finishAfterWindow": true,
+      "windows": [
+        {
+          "start": "2026-11-17T21:00:00.000Z",
+          "end": "2026-11-22T20:59:00.000Z"
+        }
+      ],
+      "format": "41 задание трёх уровней: 8 на знания, 28 на понимание, 5 на применение/анализ. Максимумы блоков 8/66/26, суммарно 100. Подготовка: реклама, маркетинг, коммуникации, тексты, интерпретация кейсов и расчёты.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/ce9f0add-efb6-4035-8187-dcf0a1eb83e9/%D0%9A%D0%A4%D0%A3_%D0%A0%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0_%D0%B8_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8_%D1%81_%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%D1%8E_%D1%81%D0%BF%D0%B5%D1%86_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf",
+        "sha256": "2e3972142d19dbecfc4b38f9a2227739a4b2be997633bec5834e75729884b0d4",
+        "bytes": 205905
+      },
+      "demo": {
+        "label": "Специализированная Демоверсия",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/ce9f0add-efb6-4035-8187-dcf0a1eb83e9/%D0%9A%D0%A4%D0%A3_%D0%A0%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D0%B0_%D0%B8_%D1%81%D0%B2%D1%8F%D0%B7%D0%B8_%D1%81_%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%8C%D1%8E_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf"
+      },
+      "communities": [
+        {
+          "label": "Чат в Телеграм",
+          "url": "https://t.me/+KqhbVdSy_FxkM2U6"
+        }
+      ],
+      "additional": [],
+      "courseUrl": "https://yandex.ru/profi/courses/pr",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Основы: Реклама и связи с общественностью",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Инструменты и типовые задания",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "Тренировочный разбор демоверсии",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "Учебный пробник и ошибки",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Социология",
+      "category": "Специализированная",
+      "organizer": "НИУ ВШЭ",
+      "priority": false,
+      "level": "Диагностика и основы",
+      "durationMinutes": 60,
+      "multiDay": false,
+      "hardStop": null,
+      "finishAfterWindow": true,
+      "windows": [
+        {
+          "start": "2026-11-17T21:00:00.000Z",
+          "end": "2026-11-18T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-21T21:00:00.000Z",
+          "end": "2026-11-22T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-23T21:00:00.000Z",
+          "end": "2026-11-24T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-27T21:00:00.000Z",
+          "end": "2026-11-28T20:59:00.000Z"
+        }
+      ],
+      "format": "Не более 30 вопросов, 100 баллов. Уровни: знания — до 5 вопросов/10 баллов, понимание — до 15/45, применение — до 10/45. Типы: один/несколько ответов, соответствие, открытый ответ. Темы: теория, методы исследований и анализ данных.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/24134832-7299-492b-abc4-447a7d5ceed9/%D0%9D%D0%98%D0%A3_%D0%92%D0%A8%D0%AD_-_%D0%A1%D0%BE%D1%86%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F_-_%D1%81%D0%BF%D0%B5%D1%86_%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B8_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf",
+        "sha256": "3cbc014f0a43ea81024e3fec6ed6c7bc387d90fdb315d6f4354c947b9af76e8a",
+        "bytes": 242771
+      },
+      "demo": {
+        "label": "Специализированная Демоверсия",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/24134832-7299-492b-abc4-447a7d5ceed9/%D0%9D%D0%98%D0%A3_%D0%92%D0%A8%D0%AD_-_%D0%A1%D0%BE%D1%86%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F_-_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf"
+      },
+      "communities": [],
+      "additional": [],
+      "courseUrl": "https://yandex.ru/profi/courses/social",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Основы: Социология",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Инструменты и типовые задания",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "Тренировочный разбор демоверсии",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "Учебный пробник и ошибки",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    },
+    {
+      "id": "innovation",
+      "name": "Управление цифровым продуктом и инноватика",
+      "category": "Специализированная",
+      "organizer": "РАНХиГС",
+      "priority": true,
+      "level": "С основ",
+      "durationMinutes": 60,
+      "multiDay": false,
+      "hardStop": null,
+      "finishAfterWindow": true,
+      "windows": [
+        {
+          "start": "2026-11-25T13:00:00.000Z",
+          "end": "2026-11-25T20:59:00.000Z"
+        },
+        {
+          "start": "2026-11-28T06:00:00.000Z",
+          "end": "2026-11-28T14:00:00.000Z"
+        }
+      ],
+      "format": "В описанном варианте 50 заданий по 2 балла; максимум 100 сохраняется при изменении числа заданий через пересчёт. Темы: MVP, гипотезы, исследования, продуктовые метрики, инновации, юнит-экономика, приоритизация и коммерциализация.",
+      "specification": {
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/ddd306ea-a48f-453c-b18d-2be1ebb937cd/%D0%A0%D0%90%D0%9D%D0%A5%D0%B8%D0%93%D0%A1_-_%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D1%8B%D0%BC_%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%BC_%D0%B8_%D0%B8%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_%D1%81%D0%BF%D0%B5%D1%86_%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%8F_%D0%B8_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf",
+        "sha256": "53aafe5651b2cdcb8958fbe71c771dea2f2d79627abd954ffd9e6f2c4be16859",
+        "bytes": 115635
+      },
+      "demo": {
+        "label": "Специализированная Демоверсия",
+        "url": "https://admin.profi.yandex.ru/profi/shared-docs/ddd306ea-a48f-453c-b18d-2be1ebb937cd/%D0%A0%D0%90%D0%9D%D0%A5%D0%B8%D0%93%D0%A1_-_%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D1%8B%D0%BC_%D0%BF%D1%80%D0%BE%D0%B4%D1%83%D0%BA%D1%82%D0%BE%D0%BC_%D0%B8_%D0%B8%D0%BD%D0%BD%D0%BE%D0%B2%D0%B0%D1%82%D0%B8%D0%BA%D0%B0_-_%D0%B4%D0%B5%D0%BC%D0%BE_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%B0%D1%8F.pdf"
+      },
+      "communities": [
+        {
+          "label": "Чат в МАКС",
+          "url": "https://max.ru/join/zk3UCA7xBeJ9d3kSbCv_5rl9bdgv4IRPfeQS2nK4iPA"
+        }
+      ],
+      "additional": [],
+      "courseUrl": "https://yandex.ru/profi/courses/innovation",
+      "pathway": [
+        {
+          "id": "basics",
+          "title": "Продукт, проблема и ценность",
+          "goal": "Понять базовые понятия и решить простую учебную задачу.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-1",
+          "title": "Исследования и проверка гипотез",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-2",
+          "title": "MVP и продуктовые метрики",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-3",
+          "title": "Юнит-экономика и приоритизация",
+          "goal": "Применить понятия к учебному примеру по материалам направления.",
+          "minutes": 45
+        },
+        {
+          "id": "topic-4",
+          "title": "Инновации, коммерциализация и пробник",
+          "goal": "Решить тренировочные задания и записать ошибки.",
+          "minutes": 45
+        }
+      ]
+    }
+  ]
+}

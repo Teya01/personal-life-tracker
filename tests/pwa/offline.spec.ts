@@ -1,0 +1,23 @@
+import {navigate} from '../e2e/navigation';
+import {test,expect} from '@playwright/test';
+test('устанавливаемая оболочка, холодный офлайн, локальная правка, APIне кэшируется и выход очищает владельца',async({page,context})=>{
+ const errors:string[]=[];page.on('pageerror',error=>errors.push(error.message));
+ const cdp=await context.newCDPSession(page);await cdp.send('WebAuthn.enable');await cdp.send('WebAuthn.addVirtualAuthenticator',{options:{protocol:'ctap2',transport:'internal',hasResidentKey:true,hasUserVerification:true,isUserVerified:true,automaticPresenceSimulation:true}});
+ await page.goto('/');const fontLicense=await page.request.get('/fonts-license.txt');expect(fontLicense.status()).toBe(200);const licenseText=await fontLicense.text();expect(licenseText).toMatch(/SIL\s+Open\s+Font\s+License\s+Version\s+1\.1/i);expect(licenseText).toContain('Copyright (c) 2012 Red Hat, Inc.');
+ const manifest=await page.request.get('/manifest.webmanifest');expect(manifest.headers()['content-type']).toContain('manifest');expect((await manifest.json()).display).toBe('standalone');
+ await page.getByLabel('Одноразовое приглашение').fill(process.env.TRACKER_TEST_INVITATION!);await page.getByRole('button',{name:'Создать passkey',exact:true}).click();await page.getByRole('button',{name:'Я сохранила код'}).click();
+ await expect(page.getByRole('combobox',{name:'Раздел трекера',exact:true})).toBeVisible();await navigate(page,'Уведомления');await expect(page.getByRole('heading',{name:'Уведомления и установка'})).toBeVisible();
+ await expect(page.getByText('Safari → Поделиться → На экран «Домой».',{exact:true})).toBeVisible();
+ await page.screenshot({path:'.local/qa/pwa-mobile.png',fullPage:true});await page.setViewportSize({width:1280,height:900});await page.screenshot({path:'.local/qa/pwa-desktop.png',fullPage:true});await page.setViewportSize({width:390,height:844});
+ await page.evaluate(async()=>{await navigator.serviceWorker.ready;});await page.reload();
+ await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
+ await navigate(page,'Задачи');await page.getByLabel('Название задачи').fill('Офлайн PWA');await page.getByRole('button',{name:'Добавить задачу',exact:true}).click();await expect(page.getByRole('status')).toContainText('Синхронизировано');
+ const cached=await page.evaluate(async()=>{const all=await caches.keys();const urls=await Promise.all(all.map(async n=>(await (await caches.open(n)).keys()).map(r=>new URL(r.url).pathname)));return urls.flat();});expect(cached.some(p=>p.startsWith('/api/')||p.startsWith('/auth/'))).toBe(false);
+ expect(cached.some(p=>/new-york-green-collage.*\.webp$/.test(p))).toBe(true);expect(cached.filter(p=>/LiberationSerif.*\.woff2$/.test(p))).toHaveLength(2);expect(cached.filter(p=>/new-york-(study|home|life).*\.webp$/.test(p))).toHaveLength(3);expect(cached).toContain('/fonts-license.txt');
+ await context.setOffline(true);await page.reload();await navigate(page,'Сегодня');const offlineCover=page.locator('.editorial-cover img');await expect.poll(()=>offlineCover.evaluate((img:HTMLImageElement)=>img.complete&&img.naturalWidth>0)).toBe(true);for(const [label,art] of [['Учёба','study'],['Питание и дом','home'],['Баланс','life']]){await navigate(page,label);await expect(offlineCover).toHaveAttribute('src',new RegExp('new-york-'+art));await expect.poll(()=>offlineCover.evaluate((img:HTMLImageElement)=>img.complete&&img.naturalWidth>0)).toBe(true);}await navigate(page,'Задачи');await expect(page.getByText('Офлайн PWA',{exact:true})).toBeVisible();
+ await page.getByLabel('Название задачи').fill('Сохранено без сети');await page.getByRole('button',{name:'Добавить задачу',exact:true}).click();await expect(page.getByRole('status')).toContainText('Сохранено локально');
+ await context.setOffline(false);await expect(page.getByRole('status')).toContainText('Синхронизировано');
+ await page.getByRole('button',{name:'Выйти',exact:true}).click();await expect(page.getByRole('button',{name:'Войти с passkey',exact:true})).toBeVisible();
+ await context.setOffline(true);await page.reload();await expect(page.getByText('Офлайн PWA',{exact:true})).toHaveCount(0);await expect(page.getByRole('button',{name:'Войти с passkey',exact:true})).toBeVisible();
+ expect(errors).toEqual([]);
+});

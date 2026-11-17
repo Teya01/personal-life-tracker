@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS owner_restore_state(owner_id TEXT PRIMARY KEY REFERENCES owners(id),epoch INTEGER NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS restore_backups(owner_id TEXT PRIMARY KEY REFERENCES owners(id),revision INTEGER NOT NULL,created_at INTEGER NOT NULL);
+CREATE TABLE IF NOT EXISTS restore_backup_entities(owner_id TEXT NOT NULL REFERENCES owners(id),id TEXT NOT NULL,kind TEXT NOT NULL,revision INTEGER NOT NULL,deleted INTEGER NOT NULL,body TEXT NOT NULL,PRIMARY KEY(owner_id,id));

@@ -1,0 +1,43 @@
+{
+  "name": "personal-life-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite --host localhost",
+    "setup:local": "node scripts/setup-local.mjs",
+    "test": "vitest run",
+    "test:e2e": "playwright test && playwright test --config playwright.planning.config.ts && playwright test --config playwright.olympiads.config.ts && playwright test --config playwright.meals.config.ts && playwright test --config playwright.learning.config.ts && playwright test --config playwright.accessibility.config.ts && playwright test --config playwright.export.config.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build && node scripts/build-pwa.mjs",
+    "test:pwa": "playwright test --config playwright.pwa.config.ts",
+    "preview": "vite preview --host localhost --port 5173 --strictPort"
+  },
+  "dependencies": {
+    "@block65/webcrypto-web-push": "2.0.0",
+    "@js-temporal/polyfill": "0.5.1",
+    "@simplewebauthn/browser": "14.0.0",
+    "@simplewebauthn/server": "14.1.0",
+    "parse5": "8.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.69.1",
+    "@playwright/test": "1.65.1",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.6",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.3.0",
+    "esbuild": "0.28.2",
+    "fake-indexeddb": "6.2.8",
+    "miniflare": "5.20261113.0-beta",
+    "typescript": "7.0.2",
+    "vite": "8.3.8",
+    "vitest": "5.1.0",
+    "wrangler": "4.162.0"
+  }
+}

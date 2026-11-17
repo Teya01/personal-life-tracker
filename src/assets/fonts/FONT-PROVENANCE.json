@@ -1,0 +1,92 @@
+{
+  "family": "Liberation Serif",
+  "version": "2.1.5",
+  "style_weight": {
+    "LiberationSerif-Regular.ttf": {
+      "style": "normal",
+      "weight": 400
+    },
+    "LiberationSerif-Italic.ttf": {
+      "style": "italic",
+      "weight": 400
+    }
+  },
+  "files": [
+    {
+      "file": "LiberationSerif-Regular.ttf",
+      "source": "$BUNDLED_RUNTIME/native/libreoffice-headless/libreoffice/LibreOfficeDev.app/Contents/Resources/fonts/truetype/LiberationSerif-Regular.ttf",
+      "bytes": 393576,
+      "sha256": "058ea80864aef09a23f45cbec2bb5400bc3dfbdea01c3f10538a21fcb497fb74",
+      "metadata": {
+        "0": "Digitized data copyright (c) 2010 Google Corporation.\nCopyright (c) 2012 Red Hat, Inc.",
+        "1": "Liberation Serif",
+        "2": "Regular",
+        "5": "Version 2.1.5",
+        "13": "Licensed under the SIL Open Font License, Version 1.1",
+        "14": "http://scripts.sil.org/OFL"
+      },
+      "cyrillic": "All 66 Russian letters present in Unicode cmap"
+    },
+    {
+      "file": "LiberationSerif-Italic.ttf",
+      "source": "$BUNDLED_RUNTIME/native/libreoffice-headless/libreoffice/LibreOfficeDev.app/Contents/Resources/fonts/truetype/LiberationSerif-Italic.ttf",
+      "bytes": 375632,
+      "sha256": "0e3dea9f8d613e006ccfa62201f33e265d19167bd0907725c3e145368b04fc2e",
+      "metadata": {
+        "0": "Digitized data copyright (c) 2010 Google Corporation.\nCopyright (c) 2012 Red Hat, Inc.",
+        "1": "Liberation Serif",
+        "2": "Italic",
+        "5": "Version 2.1.5",
+        "13": "Licensed under the SIL Open Font License, Version 1.1",
+        "14": "http://scripts.sil.org/OFL"
+      },
+      "cyrillic": "All 66 Russian letters present in Unicode cmap"
+    }
+  ],
+  "license": "SIL Open Font License 1.1, declared by both fonts nameID 13",
+  "license_text_source": "$BUNDLED_RUNTIME/native/libreoffice-headless/libreoffice/LibreOfficeDev.app/Contents/Resources/LICENSE",
+  "license_text_note": "Unmodified SIL Open Font license section extracted from the accompanying LibreOffice LICENSE; copyright notice copied from font nameID 0. Font files copied byte-for-byte.",
+  "download_note": "One official Google Fonts raw Cormorant Garamond request failed DNS resolution after 5 seconds; using verified installed font fallback. No external font was downloaded.",
+  "woff2_conversion": {
+    "python_executable": "/Library/Frameworks/Python.framework/Versions/3.12/bin/python3",
+    "fonttools_version": "4.63.0",
+    "fonttools_operation": "font = TTFont(source_ttf, recalcTimestamp=False); font.flavor = 'woff2'; font.save(destination_woff2)",
+    "brotli_adapter": "Existing Node.js native Brotli called through an in-memory Python brotli module adapter; no package installation",
+    "node_executable": "$BUNDLED_RUNTIME/node/bin/node",
+    "node_version": "24.22.3",
+    "brotli_version": "1.2.1",
+    "compression_command": [
+      "$BUNDLED_RUNTIME/node/bin/node",
+      "-e",
+      "const fs=require(\"node:fs\"),z=require(\"node:zlib\"),c=z.constants;process.stdout.write(z.brotliCompressSync(fs.readFileSync(0),{params:{[c.BROTLI_PARAM_MODE]:Number(process.argv[1]),[c.BROTLI_PARAM_QUALITY]:11}}));",
+      "2"
+    ],
+    "decompression_command": [
+      "$BUNDLED_RUNTIME/node/bin/node",
+      "-e",
+      "const fs=require(\"node:fs\"),z=require(\"node:zlib\");process.stdout.write(z.brotliDecompressSync(fs.readFileSync(0)));"
+    ],
+    "files": [
+      {
+        "file": "LiberationSerif-Regular.woff2",
+        "bytes": 146716,
+        "sha256": "0ac2f043a25178463d1985cb53a5d2bdf25f82b8fd96c2a0a374b4b80221d5fe",
+        "source_ttf": "LiberationSerif-Regular.ttf",
+        "source_sha256": "058ea80864aef09a23f45cbec2bb5400bc3dfbdea01c3f10538a21fcb497fb74",
+        "glyph_count": 2602,
+        "best_cmap_entries": 2321,
+        "verification": "All original name records, all cmap subtables, glyph order/count, horizontal metrics, weight, italic angle, units/em and all 66 Russian letters preserved; source TTF unchanged"
+      },
+      {
+        "file": "LiberationSerif-Italic.woff2",
+        "bytes": 147476,
+        "sha256": "a6a719740ebcfb4d26d295bde1e40788fdd6ffd5ac21a9a3a5780c200a12919d",
+        "source_ttf": "LiberationSerif-Italic.ttf",
+        "source_sha256": "0e3dea9f8d613e006ccfa62201f33e265d19167bd0907725c3e145368b04fc2e",
+        "glyph_count": 2610,
+        "best_cmap_entries": 2329,
+        "verification": "All original name records, all cmap subtables, glyph order/count, horizontal metrics, weight, italic angle, units/em and all 66 Russian letters preserved; source TTF unchanged"
+      }
+    ]
+  }
+}
